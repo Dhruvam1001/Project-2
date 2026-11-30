@@ -1,0 +1,28 @@
+Feature,Selected,RFE_Rank
+productid,True,1
+price_inr,True,1
+numimages,False,15
+productbrand_encoded,True,1
+primarycolor_encoded,False,5
+Segment,False,12
+age,True,1
+yearly amount spent,True,1
+time_on_app,True,1
+time_on_website,False,9
+word_count,False,3
+character_count,True,1
+avg_word_length,True,1
+sentiment,True,1
+sentiment_shift,False,14
+readability,True,1
+Sentiment_Score,False,7
+Normalized_Sentiment,False,10
+Total_Engagement_Time,False,8
+Engagement_Score,False,11
+Engagement_Cluster,False,13
+Total_Engagement,False,4
+App_Web_Ratio,True,1
+Engagement_Index,True,1
+time_on_app^2_poly,False,6
+time_on_app time_on_website_poly,True,1
+time_on_website^2_poly,False,2
